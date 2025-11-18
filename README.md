@@ -1,0 +1,3 @@
+WooCommerce B2B Customer extension enables you to privatize your entire store and allow only registered users to access your products, categories, blogs, and other pages. The non-logged-in users will be redirected to my account page to let them log in or registration to your website in order to access the website content.
+
+https://store.qaisarsatti.com/download/free-woocommerce-b2b-customer-extension/
